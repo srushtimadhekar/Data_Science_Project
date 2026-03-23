@@ -1,0 +1,140 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    color: white;
+    background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+    animation: fadeIn 1s ease-in;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 80px;
+}
+
+h1 {
+    font-size: 40px;
+    text-shadow: 0 0 10px rgba(59,130,246,0.8);
+}
+
+/* Button */
+.btn {
+    background: linear-gradient(45deg, #3b82f6, #06b6d4);
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #3b82f6;
+}
+
+/* Sections */
+section {
+    padding: 30px;
+}
+
+/* Cards */
+.cards, .kpi {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: #334155;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+select, input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Charts */
+.charts {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.chart-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+canvas {
+    background: white;
+    border-radius: 10px;
+}
+
+/* Hypothesis */
+.hypothesis {
+    text-align: center;
+}
+
+.success {
+    color: lightgreen;
+    font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.section {
+    display: none;
+    padding: 40px;
+}
+
+.section.active {
+    display: block;
+}
+
+/* Navbar buttons */
+.navbar button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+}
+
+.navbar button:hover {
+    background: #06b6d4;
+}

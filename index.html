@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>📊</h2>
+
+    <button onclick="showSection('home', this)" class="active">
+        <i class="fas fa-home"></i> Home
+    </button>
+
+    <button onclick="showSection('dashboard', this)">
+        <i class="fas fa-chart-line"></i> Dashboard
+    </button>
+
+    <button onclick="showSection('insights', this)">
+        <i class="fas fa-lightbulb"></i> Insights
+    </button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- HOME -->
+    <section id="home" class="section active">
+        <h1 data-aos="fade-up">Disaster vs Stock Market</h1>
+        <p data-aos="fade-up">Analyze how disasters affect stock performance</p>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section">
+
+        <div class="filters">
+            <select>
+                <option>Disaster</option>
+                <option>Flood</option>
+                <option>Earthquake</option>
+            </select>
+        </div>
+
+        <div class="charts">
+            <canvas id="lineChart"></canvas>
+            <canvas id="barChart"></canvas>
+        </div>
+
+    </section>
+
+    <!-- INSIGHTS -->
+    <section id="insights" class="section">
+        <h2>Key Insights</h2>
+
+        <div class="cards">
+            <div class="card">📉 Avg Drop: 8%</div>
+            <div class="card">📊 Volatility ↑ 15%</div>
+            <div class="card">⏱ Recovery: 10 days</div>
+        </div>
+
+        <div class="hypothesis">
+            <h3>Hypothesis</h3>
+            <p>p-value = 0.03</p>
+            <p class="success">✔ Significant Impact</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>

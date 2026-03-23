@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>📊 Dashboard</h2>
+</nav>
+
+<section class="filters" data-aos="fade-down">
+    <select>
+        <option>Disaster Type</option>
+        <option>Earthquake</option>
+        <option>Flood</option>
+    </select>
+
+    <select>
+        <option>Company</option>
+        <option>ExxonMobil</option>
+    </select>
+
+    <input type="date">
+</section>
+
+<section class="kpi">
+    <div class="card" data-aos="zoom-in">Avg Drop: 8%</div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="200">Volatility: +15%</div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="400">Recovery: 10 days</div>
+</section>
+
+<section class="charts">
+    <div class="chart-box" data-aos="fade-right">
+        <canvas id="lineChart"></canvas>
+    </div>
+
+    <div class="chart-box" data-aos="fade-left">
+        <canvas id="barChart"></canvas>
+    </div>
+</section>
+
+<section class="hypothesis" data-aos="zoom-in">
+    <h3>Hypothesis Testing</h3>
+    <p>p-value = 0.03</p>
+    <p class="success">✔ Significant Impact Detected</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>
